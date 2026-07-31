@@ -223,20 +223,21 @@ The project also demonstrated practical engineering skills including:
 The repository can contain:
 
 ```text
-LED-Cricket-Stump/
+Automatic-led-cricket-stumps-Impact-triggered-/
 │
 ├── README.md
+│
 ├── Documentation/
-│   └── Project_Report.pdf
+│   └── Automatic_Stumps_v1_2026.pdf
 │
 ├── Circuit/
-│   └── Circuit_Diagram.png
+│   ├── Bail_Circuit.png
+│   └── Bail_Circuit_Dismissed.png
 │
 ├── Images/
-│   ├── Prototype_Stump.jpg
-│   ├── Prototype_Bail.jpg
-│   ├── Circuit.jpg
-│   └── Testing.jpg
+│   └── Prototype.png
 │
-└── Notes/
-    └── Development_Notes.md
+└── Videos/
+    ├── Bails_V2.mp4
+    ├── Stump_Close_Up.mp4
+    └── Stumps_Reliability.mp4
