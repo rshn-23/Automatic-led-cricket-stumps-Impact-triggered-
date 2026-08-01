@@ -223,9 +223,10 @@ The project also demonstrated practical engineering skills including:
 The repository can contain:
 
 ```text
-Automatic-led-cricket-stumps-Impact-triggered-/
+Automatic-led-cricket-stumps-Impact-triggered/
 │
 ├── README.md
+├── LICENSE
 │
 ├── Documentation/
 │   └── Automatic_Stumps_v1_2026.pdf
